@@ -1,0 +1,12 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: online-shop
+spec:
+  to:
+    kind: Service
+    name: online-shop
+  port:
+    targetPort: http
+  tls:
+    termination: edge
