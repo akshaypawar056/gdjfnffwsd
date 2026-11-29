@@ -1,6 +1,1 @@
-{% extends "base.html" %}{% block content %}
-<h1>Order placed successfully!</h1>
-<p>Your order number is <strong>#{{ order_id }}</strong>.</p>
-<p>Order total: <strong>₹{{ "%.2f"|format(total) }}</strong></p>
-<a href="/">Continue shopping</a>
-{% endblock %}
+
